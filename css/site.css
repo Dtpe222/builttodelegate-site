@@ -86,7 +86,7 @@ section{padding:88px 0}
 
 /* stance */
 .stance{padding:80px 0}
-.stance blockquote{margin:0;font-family:Montserrat,sans-serif;font-weight:800;font-size:clamp(30px,5vw,52px);line-height:1.12;max-width:20ch}
+.stance blockquote{margin:0;font-family:Montserrat,sans-serif;font-weight:800;font-size:clamp(28px,4.2vw,46px);line-height:1.15;max-width:26ch}
 .stance blockquote span{color:var(--amber)}
 .stance .split{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:40px}
 .stance .col{border-radius:var(--radius);padding:24px;background:var(--navy-2)}
