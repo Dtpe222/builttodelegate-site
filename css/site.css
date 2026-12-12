@@ -109,6 +109,7 @@ section{padding:88px 0}
 .founder img{border-radius:24px;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;box-shadow:0 26px 50px -30px rgba(20,33,61,.5)}
 .founder p+p{margin-top:14px}
 .founder .body{font-size:18px;margin-top:18px}
+.founder .sig{font-family:Montserrat,sans-serif;font-weight:700;color:#14213D;margin-top:20px}
 @media(max-width:860px){.founder .wrap{grid-template-columns:1fr;gap:32px}.founder img{max-width:340px}}
 
 /* faq */
