@@ -44,12 +44,14 @@
 <h1>Your Operations Manager Is Ready.</h1>
 <p style="margin-top:14px">Tomorrow morning, you can wake up to your Business Dashboard and Daily Report. Here’s how to set it up today.</p>
 <h2>1. Download your Operations Manager</h2>
-<p><a class="btn" href="https://drive.google.com/uc?export=download&id=1nYvp0GJsbBr1xklR1Vl7NAUrmEVSw4fT" target="_blank" rel="noopener">Download Your AI Operations Manager</a></p>
+<p><a class="btn" href="#" data-dl="https://drive.google.com/uc?export=download&id=1nYvp0GJsbBr1xklR1Vl7NAUrmEVSw4fT" target="_blank" rel="noopener">Download Your AI Operations Manager</a></p>
 <p>Keep ai-operations-manager.zip as a .zip file. Don’t unzip it.</p>
 <h2>2. Open “00 Start Here” first</h2>
 <p>It walks you through setup in about 15 minutes: add the skill, connect your email, calendar and Stripe or QuickBooks, and run your first Daily Report.</p>
 <h2>3. Have it waiting every morning</h2>
 <p>In any Claude chat, type: <strong>“Every weekday at 7 AM, run my Daily Report and update my Business Dashboard.”</strong> Pick your own time, and tell it who should get the report by email. This part needs a paid Claude plan.</p>
+<p id="dl-locked" hidden style="background:#F6F1E7;border-radius:12px;padding:16px">Your download links open on the page Stripe sends you to after you pay. Lost it? Check your welcome email, or email <a href="mailto:hello@builttodelegate.com">hello@builttodelegate.com</a> and we&rsquo;ll send your files.</p>
+<script>(function(){var s=new URLSearchParams(location.search).get("session_id")||"";var ok=/^cs_(live|test)_[A-Za-z0-9]{20,}$/.test(s);document.querySelectorAll("a[data-dl]").forEach(function(a){if(ok){a.href=a.getAttribute("data-dl")}else{a.removeAttribute("target");a.setAttribute("aria-disabled","true");a.style.opacity=".45";a.style.pointerEvents="none"}});if(!ok){document.getElementById("dl-locked").hidden=false}})();</script>
 <h2>Good to know</h2>
 <ul>
 <li>Bookmark this page. This link is how you get your files again.</li>
