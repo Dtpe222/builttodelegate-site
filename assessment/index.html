@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZRSFRM4C2H"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-ZRSFRM4C2H');</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>What Should Your AI Assistant Take Off Your Plate First? | Built to Delegate</title>
 <meta name="description" content="A free 2-minute assessment for small business owners. Find out what your AI assistant should take off your plate first, and get a free ready-made Claude skill for that job.">
@@ -142,7 +144,7 @@ function draw(){
 function next(){i++;draw();if(i===Q.length)window.scrollTo({top:0,behavior:'smooth'})}
 function result(){
  var s=SKILL[A.pain],h=A.late,who=A.team==='solo'?'you’re doing it all yourself':'your team still runs it through you';
- if(!A.sent){A.sent=1;subscribe(A.pain,A);if(window.fbq)fbq('track','Lead')}
+ if(!A.sent){A.sent=1;subscribe(A.pain,A);if(window.fbq)fbq('track','Lead');if(window.gtag)gtag('event','generate_lead',{form_name:'AI assistant assessment'})}
  box.innerHTML='<div class="res"><p class="eb">'+esc(A.name)+', here’s your result</p><h2>Your AI Executive Assistant Starts With: '+s[0]+'</h2><p>You run a '+BIZ[A.biz]+', '+who+', and admin takes '+HRS[A.hours]+' of your week. The fastest win is handing off the thing that eats your day first.</p>'+
  '<div class="gift"><p class="eb">Your free starter skill</p><h3>'+s[0]+'</h3><p>'+s[2]+'</p><div class="cta-row"><a class="btn" href="/downloads/'+s[1]+'.zip" download id="dl">Download my free skill</a><a href="/start-here/" target="_blank" rel="noopener">Open the 3-minute setup guide</a></div><ol>'+
  (A.claude==='never'?'<li>Make a free account at <a href="https://claude.ai" target="_blank" rel="noopener">claude.ai</a> on a computer.</li>':'')+
