@@ -3,11 +3,15 @@
 > Built to Delegate makes ready-made AI hires that run in Claude for small business owners. Its promise: get the work of a full team before you hire one. AI handles the admin (follow-ups, inbox, scheduling, call notes, daily priorities) so owners can focus on their clients. Stance: the goal isn't to stop hiring people, it's to stop hiring people for work AI can handle. Founded by Danielle Teraé Perry. Brand of DP Global Enterprises LLC.
 
 ## Free
-- [Free assessment: What should your AI assistant take off your plate first?](https://builttodelegate.com/assessment/): 7 questions, a personal result and one free Claude skill (Follow-Up Writer, Inbox Sorter, Scheduler, Meeting Notes to Action Items, or Do This First).
-- [Setup guide](https://builttodelegate.com/start-here/): how to add a skill (.zip) to Claude in about 3 minutes.
+- [Free assessment: What should your AI assistant take off your plate first?](https://builttodelegate.com/ai-assistant-quiz/): 7 questions, a personal result and one free Claude skill (Follow-Up Writer, Inbox Sorter, Scheduler, Meeting Notes to Action Items, or Do This First).
+- [Setup guide](https://builttodelegate.com/how-to-add-skills-to-claude/): how to add a skill (.zip) to Claude in about 3 minutes.
 
 ## Products
-- Your First 5 AI Hires ($97, available now at https://builttodelegate.com/hires/): AI Executive Assistant, AI Marketing Director, AI Head of Sales, AI Finance Manager, AI Head of Talent.
+- Your First 5 AI Hires ($97, available now at https://builttodelegate.com/claude-skills-for-small-business/): AI Executive Assistant, AI Marketing Director, AI Head of Sales, AI Finance Manager, AI Head of Talent.
+
+## Blog
+- [How to Use Claude as an Executive Assistant for Your Small Business](https://builttodelegate.com/blog/how-to-use-claude-as-an-executive-assistant/): How small business owners use Claude as an AI executive assistant for follow-ups, inbox, scheduling, call notes and daily priorities, step by step.
+- [What Are Claude Skills? A Plain-English Guide for Business Owners](https://builttodelegate.com/blog/what-are-claude-skills/): Claude skills are instructions that teach Claude to do a job your way, every time. What they are, how they differ from prompts, and how to add one.
 
 ## About
 - [About Danielle Teraé and Built to Delegate](https://builttodelegate.com/about/): founder story, credentials and what Built to Delegate believes.
