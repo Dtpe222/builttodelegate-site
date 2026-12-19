@@ -1,6 +1,6 @@
 # Built to Delegate
 
-> Built to Delegate makes ready-made AI hires that run in Claude for small business owners. Its promise: get the work of a full team before you hire one. AI handles the admin (follow-ups, inbox, scheduling, call notes, daily priorities) so owners can focus on their clients. Stance: the goal isn't to stop hiring people, it's to stop hiring people for work AI can handle. Founded by Danielle Teraé Perry. Brand of DP Global Enterprises LLC.
+> Built to Delegate makes ready-made AI hires that run in Claude for small business owners. Its promise: get the work of a full team before you hire one. AI handles the admin (follow-ups, inbox, scheduling, call notes, daily priorities) so owners can focus on their clients. Stance: the goal isn't to stop hiring people, it's to stop hiring people for work AI can handle. Founded by Danielle Teraé. Brand of DP Global Enterprises LLC.
 
 ## Free
 - [Free assessment: What should your AI assistant take off your plate first?](https://builttodelegate.com/ai-assistant-quiz/): 7 questions, a personal result and one free Claude skill (Follow-Up Writer, Inbox Sorter, Scheduler, Meeting Notes to Action Items, or Do This First).
