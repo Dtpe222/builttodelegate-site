@@ -44,7 +44,8 @@ section{padding:88px 0}
 /* hero */
 .hero{padding:72px 0 88px}
 .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
-.hero h1{font-size:clamp(38px,6.2vw,64px);margin-top:14px}
+.hero h1{font-size:clamp(38px,6.2vw,64px);margin-top:0}
+.hero h1 .h1-kw{display:block;font-family:"DM Sans",system-ui,sans-serif;line-height:1.4;letter-spacing:.08em;margin-bottom:14px}
 .hero h1 em{font-style:normal;color:var(--amber-text)}
 .hero .lead{margin-top:20px}
 .cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin-top:30px}
