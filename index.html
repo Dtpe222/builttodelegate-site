@@ -49,6 +49,7 @@
    <a href="#how">How it works</a>
    <a href="#hires">The AI hires</a>
    <a href="#faq">FAQ</a>
+   <a href="/about/">About</a>
    <a class="btn sm" href="/assessment/">Free assessment</a>
   </nav>
  </div>
@@ -198,6 +199,7 @@
     <p>I'm not a developer. I'm a strategist with 7+ years in performance marketing, certified in Claude 101 and the AI Fluency Framework.</p>
     <p>Built to Delegate is the shortcut I wish I'd had: AI hires that are ready to work on day one, so you can skip the trial and error and get back to running your business.</p>
     <p class="sig">Danielle Teraé</p>
+    <p><a href="/about/">More about Danielle and Built to Delegate</a></p>
    </div>
   </div>
  </div>
@@ -241,10 +243,24 @@
    <a href="/privacy/">Privacy</a>
    <a href="/terms/">Terms</a>
    <a href="/refunds/">Refunds</a>
+   <a href="/about/">About</a>
+   <a href="/contact/">Contact</a>
    <a href="mailto:hello@builttodelegate.com">hello@builttodelegate.com</a>
   </nav>
   <p class="legal">© 2026 Built to Delegate, a brand of DP Global Enterprises LLC. Claude is a product of Anthropic. Built to Delegate is independent and not affiliated with or endorsed by Anthropic.</p>
  </div>
 </footer>
+
+<div id="exitpop" role="dialog" aria-modal="true" aria-labelledby="exitpop-h" hidden style="position:fixed;inset:0;z-index:99;background:rgba(15,27,51,.6);display:flex;align-items:center;justify-content:center;padding:20px">
+ <div style="background:var(--surface,#fffdf8);border-radius:18px;max-width:440px;width:100%;padding:30px 26px;text-align:center;position:relative">
+  <button type="button" id="exitpop-x" aria-label="Close" style="position:absolute;top:10px;right:14px;background:none;border:0;font-size:26px;cursor:pointer;color:inherit">&times;</button>
+  <p class="eyebrow">Before you go</p>
+  <h2 class="h2" id="exitpop-h" style="font-size:26px;margin:10px 0 12px">Get Your First AI Hire Free.</h2>
+  <p style="margin:0 0 20px">Take the 2-minute quiz and get a ready-made Claude skill for the job eating most of your time.</p>
+  <a class="btn" href="/assessment/">Take the free quiz</a>
+ </div>
+</div>
+<script>(function(){var k='btd_exitpop',p=document.getElementById('exitpop');function seen(){try{return localStorage.getItem(k)}catch(e){return 0}}function show(){if(seen()||!p.hidden)return;p.hidden=false;try{localStorage.setItem(k,'1')}catch(e){}if(window.gtag)gtag('event','exit_popup_shown')}function hide(){p.hidden=true}document.getElementById('exitpop-x').onclick=hide;p.addEventListener('click',function(e){if(e.target===p)hide()});document.addEventListener('keydown',function(e){if(e.key==='Escape')hide()});document.addEventListener('mouseout',function(e){if(!e.relatedTarget&&e.clientY<10)show()});if(matchMedia('(pointer:coarse)').matches)setTimeout(show,45000)})();</script>
+<style>#exitpop[hidden]{display:none!important}</style>
 </body>
 </html>
