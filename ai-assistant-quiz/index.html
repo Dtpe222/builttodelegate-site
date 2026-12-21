@@ -87,22 +87,8 @@ input[type=text],input[type=email]{width:100%;font:16px "DM Sans",sans-serif;min
 </footer>
 <script>
 (function(){
-var ML_ACCOUNT='2740118';
-var EMAILS_ON=true; // set true once the welcome emails are approved and switched on
-var FORMS={start:'206634744793793895',follow:'206634471054640490',inbox:'206634471612483097',schedule:'206634472088536654',calls:'206634472607581862',ideas:'206634473150743593'};
-function subscribe(form,A){
- try{
-  var fd=new FormData();
-  fd.append('fields[email]',A.email);
-  fd.append('fields[name]',A.name||'');
-  if(A.last)fd.append('fields[last_name]',A.last);
-  if(A.biz)fd.append('fields[lead_business_type]',A.biz);
-  if(A.pain)fd.append('fields[lead_need]',A.pain);
-  fd.append('fields[lead_source]','btd-assessment');
-  fd.append('ml-submit','1');fd.append('anticsrf','true');
-  return fetch('https://assets.mailerlite.com/jsonp/'+ML_ACCOUNT+'/forms/'+FORMS[form]+'/subscribe',{method:'POST',body:fd,mode:'no-cors',keepalive:true}).catch(function(){});
- }catch(e){}
-}
+// MailerLite removed Dec 21 2026: quiz contacts go only to GoHighLevel forms.
+var EMAILS_ON=true;
 var Q=[
 {k:'biz',q:'What kind of business do you run?',o:[['coach','Coaching or consulting'],['agency','Agency'],['realestate','Real estate'],['home','Cleaning or home services'],['beauty','Salon or beauty'],['other','Something else']]},
 {k:'team',q:'Is it just you right now?',o:[['solo','Just me'],['small','Me plus 1–3 people'],['team','4 or more']]},
@@ -148,7 +134,7 @@ function draw(){
 function next(){i++;draw();if(i===Q.length)window.scrollTo({top:0,behavior:'smooth'})}
 function result(){
  var s=SKILL[A.pain],h=A.late,who=A.team==='solo'?'you’re doing it all yourself':'your team still runs it through you';
- if(!A.sent){A.sent=1;subscribe(A.pain,A);if(window.fbq)fbq('track','Lead');if(window.gtag)gtag('event','generate_lead',{form_name:'AI assistant assessment'})}
+ if(!A.sent){A.sent=1;if(window.fbq)fbq('track','Lead');if(window.gtag)gtag('event','generate_lead',{form_name:'AI assistant assessment'})}
  box.innerHTML='<div class="res"><p class="eb">'+esc(A.name)+', here’s your result</p><h2>Your AI Executive Assistant Starts With: '+s[0]+'</h2><p>You run a '+BIZ[A.biz]+', '+who+', and admin takes '+HRS[A.hours]+' of your week. The fastest win is handing off the thing that eats your day first.</p>'+
  '<div class="gift"><p class="eb">Your free starter skill</p><h3>'+s[0]+'</h3><p>'+s[2]+'</p><div class="cta-row"><a class="btn" href="/downloads/'+s[1]+'.zip" download id="dl">Download my free skill</a><a href="/how-to-add-skills-to-claude/" target="_blank" rel="noopener">Open the 3-minute setup guide</a></div><ol>'+
  (A.claude==='never'?'<li>Make a free account at <a href="https://claude.ai" target="_blank" rel="noopener">claude.ai</a> on a computer.</li>':'')+
