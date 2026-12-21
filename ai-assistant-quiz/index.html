@@ -121,7 +121,7 @@ function draw(){
    if(!n){er.textContent='Enter your name.';return}
    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(m)){er.textContent='Enter a valid email.';return}
    var parts=n.split(/\s+/);A.full=n;A.name=parts[0];A.last=parts.slice(1).join(' ');A.email=m;
-   if(!A.started){A.started=1;subscribe('start',A)}
+   if(!A.started){A.started=1}
    i=0;draw()};
  } else if(i<Q.length){
   var q=Q[i],sel=A[q.k];
