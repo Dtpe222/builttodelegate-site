@@ -10,6 +10,7 @@
 - Your First 5 AI Hires ($97, available now at https://builttodelegate.com/claude-skills-for-small-business/): AI Executive Assistant, AI Marketing Director, AI Head of Sales, AI Finance Manager, AI Hiring Manager.
 
 ## Blog
+- [Is Claude Safe for Business? What Small Business Owners Should Know About Their Data](https://builttodelegate.com/blog/is-claude-safe-for-business/): Is Claude safe for business data? What happens to your chats, the one privacy setting to check, what never to paste in, and how to use client info safely.
 - [How to Use Claude as an Executive Assistant for Your Small Business](https://builttodelegate.com/blog/how-to-use-claude-as-an-executive-assistant/): How small business owners use Claude as an AI executive assistant for follow-ups, inbox, scheduling, call notes and daily priorities, step by step.
 - [What Are Claude Skills? A Plain-English Guide for Business Owners](https://builttodelegate.com/blog/what-are-claude-skills/): Claude skills are instructions that teach Claude to do a job your way, every time. What they are, how they differ from prompts, and how to add one.
 
