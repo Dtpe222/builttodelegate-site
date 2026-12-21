@@ -7,7 +7,7 @@
 - [Setup guide](https://builttodelegate.com/how-to-add-skills-to-claude/): how to add a skill (.zip) to Claude in about 3 minutes.
 
 ## Products
-- Your First 5 AI Hires ($97, available now at https://builttodelegate.com/claude-skills-for-small-business/): AI Executive Assistant, AI Marketing Director, AI Head of Sales, AI Finance Manager, AI Head of Talent.
+- Your First 5 AI Hires ($97, available now at https://builttodelegate.com/claude-skills-for-small-business/): AI Executive Assistant, AI Marketing Director, AI Head of Sales, AI Finance Manager, AI Hiring Manager.
 
 ## Blog
 - [How to Use Claude as an Executive Assistant for Your Small Business](https://builttodelegate.com/blog/how-to-use-claude-as-an-executive-assistant/): How small business owners use Claude as an AI executive assistant for follow-ups, inbox, scheduling, call notes and daily priorities, step by step.
