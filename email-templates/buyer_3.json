@@ -1,0 +1,8 @@
+{
+ "subject": "Did your first hire start yet?",
+ "preheader": "The fastest way to get time back this week.",
+ "from": "hello@builttodelegate.com",
+ "from_name": "Danielle | Built to Delegate",
+ "reply_to": "hello@builttodelegate.com",
+ "plain_text": "Hello,\n\nYou have received a newsletter from {$account}.\n\nHowever, your email software can't display HTML emails. You can view the newsletter by clicking here:\n\n{$url}{link-id:207450499048277514}\n\n\n\nYou're receiving this newsletter because you have shown interest in {$account}.\nNot interested anymore? Click here to unsubscribe:\n{$unsubscribe}{link-id:207450499041986057}"
+}
