@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZRSFRM4C2H"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-ZRSFRM4C2H');</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to Connect Claude to Gmail | Built to Delegate</title>
+<meta name="description" content="How to connect Claude to Gmail and Google Calendar: setup steps, what Claude can do in your inbox, how approval works and whether it trains on your email.">
+<link rel="canonical" href="https://builttodelegate.com/blog/how-to-connect-claude-to-gmail/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Built to Delegate">
+<meta property="og:title" content="How to Connect Claude to Gmail and Google Calendar">
+<meta property="og:description" content="How to connect Claude to Gmail and Google Calendar: setup steps, what Claude can do in your inbox, how approval works and whether it trains on your email.">
+<meta property="og:url" content="https://builttodelegate.com/blog/how-to-connect-claude-to-gmail/">
+<meta property="og:image" content="https://builttodelegate.com/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/img/mark.svg" type="image/svg+xml">
+<link rel="icon" href="/img/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "How to Connect Claude to Gmail and Google Calendar", "description": "How to connect Claude to Gmail and Google Calendar: setup steps, what Claude can do in your inbox, how approval works and whether it trains on your email.", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Person", "name": "Danielle Teraé", "url": "https://builttodelegate.com/about/"}, "publisher": {"@id": "https://builttodelegate.com/#org", "@type": "Organization", "name": "Built to Delegate", "logo": "https://builttodelegate.com/img/apple-touch-icon.png"}, "mainEntityOfPage": "https://builttodelegate.com/blog/how-to-connect-claude-to-gmail/", "image": "https://builttodelegate.com/img/og.png"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can Claude connect to Gmail?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Claude has Google Workspace connectors for Gmail, Google Calendar and Google Drive, and Anthropic says they're available to all Claude users on the web and on Claude Desktop, including free accounts."}}, {"@type": "Question", "name": "How do I connect Claude to Gmail?", "acceptedAnswer": {"@type": "Answer", "text": "To connect Claude to Gmail, you sign in to your Google account from inside Claude and approve access. On a computer:"}}, {"@type": "Question", "name": "What can Claude do in my Gmail once it's connected?", "acceptedAnswer": {"@type": "Answer", "text": "Once you connect Claude to Gmail, it can handle most of the inbox work you'd give an assistant:"}}, {"@type": "Question", "name": "What can Claude do with Google Calendar?", "acceptedAnswer": {"@type": "Answer", "text": "With Google Calendar connected, Claude can create, change and delete events, find a time that works for everyone on the invite, set up recurring meetings and accept or decline invitations. That covers the back-and-forth of \"does Tuesday at 2 work?\" that eats a small business owner's week."}}, {"@type": "Question", "name": "Will Claude send emails without asking me?", "acceptedAnswer": {"@type": "Answer", "text": "Not by default. Outside Auto mode, Claude asks for your approval before it sends, replies to or forwards an email, and before any other action it takes for you in Gmail or Calendar."}}, {"@type": "Question", "name": "Does Claude train on my Gmail?", "acceptedAnswer": {"@type": "Answer", "text": "No. Anthropic says it does not train its models on your Gmail, Calendar or Drive connector data. Claude pulls only what it needs for your request, the data is encrypted, and it's kept with the chat it was used in. Delete the chat and you delete what Claude retrieved."}}, {"@type": "Question", "name": "Why won't my Google Workspace email connect to Claude?", "acceptedAnswer": {"@type": "Answer", "text": "If your business email runs on Google Workspace, your Google admin may need to approve Claude first. In the Google Admin console (admin.google.com), go to Security, then Access and data control, then API controls, then Manage third-party app access, and set Claude as Trusted. The change can take about 15 minutes to kick in."}}, {"@type": "Question", "name": "How do I disconnect Claude from Gmail?", "acceptedAnswer": {"@type": "Answer", "text": "To disconnect Claude from Gmail, go to your connectors in Claude (claude.ai/customize/connectors), open the Google connector, click Disconnect and confirm. You can also remove Claude's access from your Google account at myaccount.google.com/connections. Don't remove the separate entry you use to sign in to Claude with Google."}}, {"@type": "Question", "name": "What should I have Claude do first in my inbox?", "acceptedAnswer": {"@type": "Answer", "text": "Start with the inbox job that costs you the most time each week, and give Claude clear rules for it. Connecting Claude to Gmail gives it access to your email. It doesn't tell Claude how you run your business: who gets a same-day reply, how you sign off, what never goes out without you looking at it first."}}]}]}</script>
+<!-- Google Tag Manager (Google Ads tag, Built to Delegate) -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PN76RX96');</script>
+<!-- End Google Tag Manager -->
+<!-- Meta Pixel -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','1667223874843975');fbq('track','PageView');</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1667223874843975&ev=PageView&noscript=1"></noscript>
+<!-- End Meta Pixel -->
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+ <div class="wrap">
+  <a class="brand" href="/" aria-label="Built to Delegate home"><img src="/img/mark.svg" alt="" width="40" height="40"><span><small>Built to</small><b>Delegate</b></span></a>
+  <nav class="nav" aria-label="Main">
+   <a href="/#how">How it works</a>
+   <a href="/#hires">The AI hires</a>
+   <a href="/#faq">FAQ</a>
+   <a href="/about/">About</a>
+   <a href="/blog/">Blog</a>
+   <a class="btn sm" href="/ai-assistant-quiz/">Free assessment</a>
+  </nav>
+ </div>
+</header>
+
+<main id="main" class="page">
+<p class="eyebrow"><a href="/blog/">Blog</a></p>
+<h1 style="margin-bottom:12px">How to Connect Claude to Gmail and Google Calendar</h1>
+<p class="updated">By <a href="/about/">Danielle Teraé</a>, founder of Built to Delegate · December 23, 2026</p>
+<p class="lead-p">You can connect Claude to Gmail in a few minutes using Claude's Google Workspace connectors. Once it's connected, Claude can search your inbox, sum up long threads, draft replies and, with your OK, send them. The same setup covers Google Calendar, so Claude can find open times and book meetings for you too.</p>
+
+<h2>Can Claude connect to Gmail?</h2>
+<p>Yes. Claude has Google Workspace connectors for Gmail, Google Calendar and Google Drive, and Anthropic says they're available to all Claude users on the web and on Claude Desktop, including free accounts.</p>
+<p>Claude can only reach the Google account you connect. It works inside the permissions that account already has, so connecting your business Gmail doesn't give it access to anyone else's inbox.</p>
+
+<h2>How do I connect Claude to Gmail?</h2>
+<p>To connect Claude to Gmail, you sign in to your Google account from inside Claude and approve access. On a computer:</p>
+<ol>
+<li>Log in at claude.ai, or open the Claude Desktop app.</li>
+<li>Open Customize, then Connectors, and find Gmail. You can also browse every connector at claude.ai/directory.</li>
+<li>Sign in with the Google account you use for your business and approve the permissions. Google's screen mentions sending email. That's expected: it's what lets Claude send a message after you approve it.</li>
+<li>Do the same for Google Calendar if you want help with scheduling.</li>
+<li>In a new chat, click the plus sign, hover over Connectors and check that Gmail is switched on.</li>
+</ol>
+<p>Then test it with something simple, like "Find the last three emails from my accountant and tell me what she needs from me."</p>
+
+<h2>What can Claude do in my Gmail once it's connected?</h2>
+<p>Once you connect Claude to Gmail, it can handle most of the inbox work you'd give an assistant:</p>
+<ul>
+<li>Search and read your email, and sum up long threads.</li>
+<li>Draft replies for you to review.</li>
+<li>Send, reply to and forward email, with your approval.</li>
+<li>Organize email with labels.</li>
+<li>Open attachments up to about 12 MB each. In a chat, this needs "Create and edit files" switched on in Settings, under Capabilities.</li>
+</ul>
+<p>Anthropic doesn't list deleting or archiving email among the things the Gmail connector does, so plan on doing your own cleanup. Very large mailboxes can be slower, and some advanced Gmail search filters may not work.</p>
+
+<h2>What can Claude do with Google Calendar?</h2>
+<p>With Google Calendar connected, Claude can create, change and delete events, find a time that works for everyone on the invite, set up recurring meetings and accept or decline invitations. That covers the back-and-forth of "does Tuesday at 2 work?" that eats a small business owner's week.</p>
+
+<h2>Will Claude send emails without asking me?</h2>
+<p>Not by default. Outside Auto mode, Claude asks for your approval before it sends, replies to or forwards an email, and before any other action it takes for you in Gmail or Calendar.</p>
+<p>Auto mode works differently. In Auto mode, those actions can run without asking you unless an automated check flags them as risky, and Anthropic notes that the check can miss things. If you want to approve every email, stay in Manual mode or set the tool's permission to "Always ask" where you see that option. On a Claude Team plan, the account owner decides whether members can skip approval.</p>
+<p>My advice: keep approval on for anything that goes to a client. Reading a draft takes seconds. Cleaning up after a wrong email to a client takes a lot longer.</p>
+
+<h2>Does Claude train on my Gmail?</h2>
+<p>No. Anthropic says it does not train its models on your Gmail, Calendar or Drive connector data. Claude pulls only what it needs for your request, the data is encrypted, and it's kept with the chat it was used in. Delete the chat and you delete what Claude retrieved.</p>
+<p>There's one catch on personal plans. If you've opted in to letting Anthropic use your chats to improve its models, email content you copy and paste into a chat yourself can be used. Letting Claude read your email through the Gmail connector is the cleaner habit.</p>
+
+<h2>Why won't my Google Workspace email connect to Claude?</h2>
+<p>If your business email runs on Google Workspace, your Google admin may need to approve Claude first. In the Google Admin console (admin.google.com), go to Security, then Access and data control, then API controls, then Manage third-party app access, and set Claude as Trusted. The change can take about 15 minutes to kick in.</p>
+<p>On a Claude Team or Enterprise plan, an owner also has to turn the Google connectors on under Organization settings, then Connectors, before anyone on the team can sign in. If you're a one-person business, the admin is probably you.</p>
+
+<h2>How do I disconnect Claude from Gmail?</h2>
+<p>To disconnect Claude from Gmail, go to your connectors in Claude (claude.ai/customize/connectors), open the Google connector, click Disconnect and confirm. You can also remove Claude's access from your Google account at myaccount.google.com/connections. Don't remove the separate entry you use to sign in to Claude with Google.</p>
+<p>If you only want Claude to stay out of your email for one chat, use the toggle under the plus sign instead.</p>
+
+<h2>What should I have Claude do first in my inbox?</h2>
+<p>Start with the inbox job that costs you the most time each week, and give Claude clear rules for it. Connecting Claude to Gmail gives it access to your email. It doesn't tell Claude how you run your business: who gets a same-day reply, how you sign off, what never goes out without you looking at it first.</p>
+<p>That's what a skill is for. A skill is a set of instructions that teaches Claude to do one job your way, every time (here's <a href="/blog/what-are-claude-skills/">a plain-English guide to Claude skills</a>). An Inbox Sorter skill, for example, tells you which emails need you today and drafts the replies for the rest. In my own business, my AI team in Claude drafts my follow-up emails and manages my calendar, and in a busy week that's 20 to 35 hours back.</p>
+<p>If you want the full setup, read <a href="/blog/how-to-use-claude-as-an-executive-assistant/">how to use Claude as an executive assistant</a>, or get the AI Executive Assistant ready-made in <a href="/claude-skills-for-small-business/">Your First 5 AI Hires</a>. Our <a href="/how-to-add-skills-to-claude/">setup guide</a> shows how to add a skill in about 3 minutes. Not sure which job to hand off first? <a href="/ai-assistant-quiz/">Take the free 2-minute quiz</a> and get one skill free.</p>
+<div style="margin:36px 0 8px;padding:24px;border-radius:16px;background:var(--cream,#f6efe2)">
+<p style="margin:0 0 14px"><strong>Find your first AI hire.</strong> Take the free 2-minute quiz and get a ready-made Claude skill for the job eating most of your time.</p>
+<a class="btn" href="/ai-assistant-quiz/">Take the free quiz</a>
+</div>
+</main>
+
+<footer>
+ <div class="wrap">
+  <a class="brand" href="/" aria-label="Built to Delegate home"><img src="/img/mark-dark.svg" alt="" width="40" height="40"><span><small>Built to</small><b>Delegate</b></span></a>
+  <nav aria-label="Footer">
+   <a href="/ai-assistant-quiz/">Free assessment</a>
+   <a href="/how-to-add-skills-to-claude/">Setup guide</a>
+   <a href="https://www.instagram.com/builttodelegate/">Instagram</a>
+   <a href="/privacy/">Privacy</a>
+   <a href="/terms/">Terms</a>
+   <a href="/refunds/">Refunds</a>
+   <a href="/about/">About</a>
+   <a href="/contact/">Contact</a>
+   <a href="/blog/">Blog</a>
+   <a href="mailto:hello@builttodelegate.com">hello@builttodelegate.com</a>
+  </nav>
+  <p class="legal">© 2026 Built to Delegate, a brand of DP Global Enterprises LLC. Claude is a product of Anthropic. Built to Delegate is independent and not affiliated with or endorsed by Anthropic.</p>
+ </div>
+</footer>
+<script src="https://widgets.leadconnectorhq.com/loader.js" data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="6b28e44ed600373a2e12e141" data-source="WEBSITE"></script>
+</body>
+</html>
