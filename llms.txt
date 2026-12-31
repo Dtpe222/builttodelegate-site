@@ -10,6 +10,7 @@
 - Your First 5 AI Hires ($97, available now at https://builttodelegate.com/claude-skills-for-small-business/): AI Executive Assistant, AI Marketing Director, AI Head of Sales, AI Finance Manager, AI Hiring Manager.
 
 ## Blog
+- [Claude vs ChatGPT for Small Business: Which Should You Use for Admin?](https://builttodelegate.com/blog/claude-vs-chatgpt-for-small-business/): Claude vs ChatGPT for small business: what each costs, how they handle admin, Gmail and your data, and which one a small business owner should start with.
 - [AI Assistant vs Virtual Assistant: Which Should a Small Business Hire First?](https://builttodelegate.com/blog/ai-assistant-vs-virtual-assistant/): AI assistant vs virtual assistant: which admin to give Claude, what still needs a person, what each costs and which a small business should hire first.
 - [Claude Pricing for Small Business: Which Plan Do You Actually Need?](https://builttodelegate.com/blog/claude-pricing-for-small-business/): Claude pricing for small business, explained: what Free, Pro, Max, Ultra and Team cost in December 2026, and which plan a small business owner needs.
 - [How to Connect Claude to Gmail and Google Calendar](https://builttodelegate.com/blog/how-to-connect-claude-to-gmail/): How to connect Claude to Gmail and Google Calendar: setup steps, what Claude can do in your inbox, how approval works and whether it trains on your email.
